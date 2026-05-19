@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diet Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🍎 My Diet Planner</h1>
+  </header>
+
+  <main>
+    <section class="planner">
+      <h2>Plan Your Meals</h2>
+      <form id="meal-form">
+        <label for="meal">Meal Name:</label>
+        <input type="text" id="meal" placeholder="e.g., Breakfast" required>
+
+        <label for="items">Food Items (comma separated):</label>
+        <input type="text" id="items" placeholder="e.g., Oats, Banana" required>
+
+        <button type="submit">Add Meal</button>
+      </form>
+    </section>
+
+    <section class="diet-list">
+      <h2>📋 Your Diet Plan</h2>
+      <ul id="meal-list"></ul>
+      <p id="total-calories">Total Calories: 0</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ for healthy living</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
